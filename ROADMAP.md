@@ -8,6 +8,7 @@ Repo: https://github.com/tormigit/seljeDrive-Document-Library-for-Google-Drive
 Prod: https://wordpress.org/plugins/seljedrive-document-library-for-google-drive/
 
 ## Now
+- [ ] Release 1.3.7 on WordPress.org: push to GitHub, copy to SVN trunk, tag 1.3.7 (built and committed locally; tested up to WP 7.2, MIT, Buy Me a Coffee, Skrivline link removed)
 
 ## Next
 

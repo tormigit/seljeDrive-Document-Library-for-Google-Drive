@@ -3,9 +3,9 @@ Contributors: seljenes
 Tags: google drive, documents, file browser, shortcode, library
 Donate link: https://buymeacoffee.com/seljesoft
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.3.6
+Stable tag: 1.3.7
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -224,6 +224,13 @@ WordPress typically uses compiled `.mo` files at runtime.
 
 == Changelog ==
 
+= 1.3.7 =
+
+- Tested up to WordPress 7.2
+- License changed to MIT (a permissive, GPL-compatible license)
+- Donate button and donate link now go to Buy Me a Coffee (buymeacoffee.com/seljesoft)
+- Admin sidebar: sTimeFlow is now described as a timeline builder; removed the skrivline link (the app has closed)
+
 = 1.3.6 =
 
 - Tested up to WordPress 7.1
@@ -321,6 +328,10 @@ WordPress typically uses compiled `.mo` files at runtime.
 - Improved admin UI translations
 
 == Upgrade Notice ==
+
+= 1.3.7 =
+
+WordPress 7.2 compatibility, MIT license, new donate link and updated admin sidebar links. No database changes required.
 
 = 1.3.6 =
 
