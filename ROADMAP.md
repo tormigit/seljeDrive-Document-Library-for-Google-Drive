@@ -1,0 +1,22 @@
+# seljeDrive Document Library for Google Drive
+
+Stage: Paused
+Health: green
+Version: 1.3.6
+Summary: WordPress plugin that shows a Google Drive folder as an explorer-style document library via shortcode, with per-library access control.
+Repo: https://github.com/tormigit/seljeDrive-Document-Library-for-Google-Drive
+Prod: https://wordpress.org/plugins/seljedrive-document-library-for-google-drive/
+
+## Now
+- [ ] Publish as a fresh public GitHub repo (old private repo renamed to -archive)
+
+## Next
+
+## Later
+
+## Done
+- [x] Ready for public GitHub: Buy Me a Coffee link, neutral sTimeFlow wording, clean ignore list
+- [x] Published on WordPress.org (stable 1.3.6, tested up to WP 7.1)
+
+## Notes
+Release zip is built into `dist/` (README.md and other .md files are not included). Changelog: `readme.txt`.

@@ -1,0 +1,4 @@
+dist/
+vendor/
+languages/*.mo
+.claude/
